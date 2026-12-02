@@ -1,0 +1,9 @@
+BT6 SCORING — PAKET APLIKASI WEB
+
+Cara memasang di Android:
+1. Unggah seluruh isi folder ini ke hosting web yang mendukung HTTPS (misalnya GitHub Pages atau Netlify). Jangan ubah nama file.
+2. Buka alamat HTTPS hasil hosting di Chrome Android.
+3. Pilih menu ⋮ lalu “Instal aplikasi” atau “Tambahkan ke layar utama”.
+4. Ikon BT6 Scoring akan muncul di layar utama.
+
+Aplikasi memerlukan HTTPS (atau localhost) agar bisa diinstal sebagai PWA. Setelah dibuka pertama kali, file inti disimpan untuk akses offline.
